@@ -1,0 +1,599 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+.header-image {
+  height: 100vh;
+  background-image: url(img/opener-img.jpg);
+  background-size: cover;
+  background-position: 50% 50%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.header-bar {
+  display: flex;
+  position: absolute;
+  top: 16px;
+  left: 0;
+  right: 0;
+  height: 112px;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Raleway", sans-serif;
+  font-size: 24px;
+  margin-inline: 120px;
+}
+
+.flower-size {
+  width: 64px;
+  height: 64px;
+}
+
+.menu-link {
+  display: grid;
+  grid-auto-flow: column;
+  column-gap: 50px;
+}
+
+.menu-link a {
+  font-family: "Raleway", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  text-decoration: none;
+  color: white;
+}
+
+.nav-hover:hover {
+  color: rgb(186, 243, 243);
+}
+
+.icon-phone {
+  width: 25px;
+  height: 25px;
+  padding-right: 12px;
+}
+
+.phone-look {
+  background-color: #9f0908;
+  border: groove 2px white;
+  padding: 5px;
+  border-radius: 10px;
+  display: flex;
+  align-items: anchor-center;
+  margin-top: -5px;
+}
+
+.phone-look:hover {
+  text-decoration: none;
+  background-color: #bb0707;
+}
+
+.head-container-title {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.h1-look {
+  font-family: "Raleway", sans-serif;
+  font-weight: bold;
+  font-size: 96px;
+  margin-block: 0;
+  text-align: center;
+}
+
+.descrip-section {
+  color: white;
+  margin: 0px;
+  font-family: "Raleway", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+}
+
+.order {
+  margin-top: 120px;
+}
+
+.order-flex {
+  margin-top: 64px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.order-line {
+  margin-top: 64px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.order-step {
+  display: flex;
+  flex-direction: column-reverse;
+  text-align: center;
+  font-family: "Economica", sans-serif;
+  font-weight: bold;
+  font-size: 56px;
+  align-items: center;
+  gap: 16px;
+}
+
+.order-img{
+  width: 128px;
+}
+
+.broth {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.toppings {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.menu-section {
+  background-image: url(img/section_our_menu_bg.jpg);
+  padding: 120px;
+  margin-top: 120px;
+  background-size: cover;
+}
+
+h2 {
+  font-family: "Raleway", sans-serif;
+  color: #9f0908;
+  margin-block: 0;
+  text-align: center;
+  font-size: 80px;
+  font-weight: bold;
+}
+
+.meal-1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  margin-top: 56px;
+}
+
+h3 {
+  font-family: "Economica", sans-serif;
+  font-weight: bold;
+  font-size: 56px;
+  margin-block: 0;
+  margin-left: 9px;
+}
+
+.table-list {
+  font-family: "Raleway", sans-serif;
+  font-weight: bold;
+  font-size: 32px;
+  color: #675e54;
+  padding-top: 16px;
+  border-spacing: 8px;
+}
+
+.price-padding {
+  padding-left: 256px;
+}
+
+.meal-2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  margin-top: 56px;
+}
+
+.meal-3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  margin-top: 56px;
+}
+
+.sup-img {
+  width: 352px;
+  height: 352px;
+}
+
+.us-location {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 120px;
+  margin-bottom: 64px;
+}
+
+.location-h2 {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 80px;
+  color: #9f0908;
+  margin: 0px;
+}
+
+.adress {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  margin-top: 8px;
+}
+
+.adress-img {
+  height: 24px;
+  width: 24px;
+  margin-right: 8px;
+}
+
+.address-lettering {
+  font-family: "Raleway", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+}
+
+.map-control {
+  width: 100%;
+  height: 450px;
+  border: 0;
+}
+
+.footer {
+  background-color: #0a141e;
+  color: white;
+  height: 144px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 120px;
+  padding-right: 120px;
+}
+
+.media-icons {
+  height: 40px;
+  width: 40px;
+  padding: 5px;
+}
+
+.footer-flower {
+  height: 44px;
+}
+
+table {
+  border-spacing: 10px;
+}
+
+@media (min-width: 778px) and (max-width: 1280px) {
+  .header-bar {
+    height: 112px;
+    font-size: 20px;
+    margin-inline: 24px;
+  }
+
+  .head-container-title{
+    margin-bottom: 250px;
+  }
+
+  .nav-none {
+    display: none;
+  }
+
+  .menu-link a {
+    font-size: 20px;
+  }
+
+  .icon-phone {
+    width: 24px;
+    height: 24px;
+    padding-right: 8px;
+  }
+
+  .h1-look {
+    font-size: 72px;
+  }
+
+  .order {
+    margin-top: 96px;
+    padding-inline: 24px;
+  }
+
+  .order-flex {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 48px;
+  }
+
+  .order-step {
+    gap: 8px;
+    font-size: 32px;
+  }
+
+  .order-img {
+    width: 112px;
+  }
+
+  .menu-section {
+    margin-top: 96px;
+    padding-inline: 24px;
+    padding-block: 96px;
+  }
+
+  .h2-font {
+    margin-bottom: 48px;
+  }
+
+  h2 {
+    font-size: 64px;
+  }
+
+  .meal-1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    margin-top: 32px;
+  }
+
+  .sup-img {
+    width: 352px;
+    height: 352px;
+  }
+
+  h3 {
+    font-size: 32px;
+  }
+
+  .table-list {
+    font-size: 24px;
+  }
+
+  .price-padding {
+    padding-left: 120px;
+  }
+
+  .meal-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    margin-top: 32px;
+  }
+
+  .meal-3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    margin-top: 32px;
+  }
+
+  .us-location {
+    margin-top: 96px;
+    margin-bottom: 48px;
+  }
+
+  .location-h2 {
+    font-size: 64px;
+  }
+
+  .address-lettering {
+    font-size: 20px;
+  }
+}
+
+@media  (max-width: 778px) {
+  .header-bar {
+    height: 64px;
+    font-size: 16px;
+    margin-inline: 16px;
+  }
+
+  .nav-none {
+    display: none;
+  }
+
+  .flower-size {
+    width: 40px;
+    height: 40px;
+  }
+
+  .menu-link a {
+    font-size: 16px;
+  }
+
+  .icon-phone {
+    width: 16px;
+    height: 16px;
+    padding-right: 4px;
+    padding-left: 4px;
+  }
+
+  .h1-look {
+    font-size: 44px;
+  }
+
+  .descrip-section {
+    font-size: 16px;
+    margin-bottom: 120px;
+  }
+
+  h2{
+    font-size: 40px;
+  }
+
+  .h2-font {
+    margin-bottom: 40px;
+  }
+
+  .meal-1 {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin-top: 0px;
+  }
+
+  .sup-img {
+    width: 343px;
+    height: 343px;
+  }
+
+  h3 {
+    font-size: 32px;
+  }
+
+  .table-list {
+    font-size: 24px;
+    padding-top: 8px;
+  }
+
+  .price-padding {
+    padding-left: 75px;
+  }
+
+  .meal-3 {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    margin-top: 32px;
+  }
+
+  .meal-3 {
+    gap: 24px;
+  }
+
+  .location-h2 {
+    font-size: 40px;
+  }
+
+  .adress {
+    margin-top: 0;
+  }
+
+  .footer {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  .order {
+    margin-top: 72px;
+    padding-inline: 16px;
+  }
+
+  .order-flex {
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+    gap: 32px;
+  }
+
+  .order-step {
+    gap: 8px;
+    font-size: 24px;
+  }
+
+  .footer {
+    height: 86px;
+    padding-inline: 16px;
+  }
+
+  .orderh2 {
+    font-size: 48px;
+  }
+
+  .menu-section {
+    margin-top: 72px;
+    padding-inline: 16px;
+    padding-block: 72px;
+  }
+
+  .orderh2 {
+    font-size: 32px;
+  }
+
+  .order-img {
+    width: 112px;
+  }
+
+  .order-line {
+    gap: 32px;
+    margin-top: 40px;
+  }
+
+  .noodle {
+    gap: 8px;
+  }
+
+  .broth {
+    gap: 8px;
+  }
+
+  .toppings {
+    gap: 8px;
+  }
+
+  .text-move {
+    font-size: 24px;
+  }
+
+  .meal-2 {
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 16px;
+    margin-top: 32px;
+  }
+
+  .us-location {
+    margin-top: 72px;
+    margin-bottom: 40px;
+    gap: 8px;
+  }
+
+  .address-lettering {
+    font-size: 16px;
+  }
+
+  .footer-flower {
+    height: 40px;
+  }
+}
+
+@media (max-width: 374px) {
+  .h1-look {
+    font-size: 36px;
+  }
+
+  .descrip-section {
+    font-size: 18px;
+    margin-bottom: 120px;
+  }
+
+  .sup-img {
+    width: 275px;
+    height: 275px;
+  }
+
+  .price-padding {
+    padding-left: 50px;
+  }
+
+
+  .address-lettering {
+    font-size: 14px;
+  }
+}
